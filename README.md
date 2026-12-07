@@ -5,7 +5,7 @@
 
 <!-- badges: start -->
 
-[![phs_checks.yaml](https://github.com/alan-y/bbvmisc/actions/workflows/phs_checks.yaml/badge.svg)](https://github.com/alan-y/bbvmisc/actions/workflows/phs_checks.yaml)
+[![phs_package_checks.yaml](https://github.com/alan-y/bbvmisc/actions/workflows/phs_package_checks.yaml/badge.svg)](https://github.com/alan-y/bbvmisc/actions/workflows/phs_package_checks.yaml)
 <!-- badges: end -->
 
 The goal of bbvmisc is to provide useful miscellaneous functions for the
