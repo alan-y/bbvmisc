@@ -25,4 +25,5 @@ jobs:
       contents: write
       pull-requests: write
       statuses: write
-    secrets: inherit
+    secrets:
+      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
